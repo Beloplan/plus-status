@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Beloplan Plus web app",
+    "url": "https://plus.beloplan.be/",
+    "icon": "https://icons.duckduckgo.com/ip3/plus.beloplan.be.ico",
+    "slug": "beloplan-plus-web-app",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 381,
+    "timeDay": 381,
+    "timeWeek": 381,
+    "timeMonth": 381,
+    "timeYear": 381,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Beloplan Plus API",
+    "url": "https://plus.beloplan.be/api/version",
+    "icon": "https://icons.duckduckgo.com/ip3/plus.beloplan.be.ico",
+    "slug": "beloplan-plus-api",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 365,
+    "timeDay": 365,
+    "timeWeek": 365,
+    "timeMonth": 365,
+    "timeYear": 365,
+    "dailyMinutesDown": {}
+  }
+]
