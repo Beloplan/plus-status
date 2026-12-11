@@ -1,0 +1,34 @@
+owner: Beloplan
+repo: plus-status
+
+sites:
+  - name: Beloplan Plus web app
+    url: https://plus.beloplan.be/
+  - name: Beloplan Plus API
+    url: https://plus.beloplan.be/api/version
+
+status-website:
+  cname: plus-status.beloplan.be
+  logoUrl: https://plus-status.beloplan.be/beloplan-icon.svg
+  favicon: https://plus-status.beloplan.be/beloplan-icon.svg
+  themeUrl: https://plus-status.beloplan.be/beloplan.css
+  # Upptime hard-codes an emoji in front of the overall status line; Beloplan never shows emoji.
+  js: |
+    new MutationObserver(function(){document.querySelectorAll('article').forEach(function(a){var n=a.firstChild;if(n&&n.nodeType===3&&/^[\u2600-\u27BF\uD83C-\uDBFF\uDC00-\uDFFF\s]+$/.test(n.nodeValue)){n.nodeValue='';}});}).observe(document.documentElement,{childList:true,subtree:true});
+    (function(){
+    var root=document.documentElement;
+    try{var t=localStorage.getItem("bp-theme");if(t==="light"||t==="dark")root.setAttribute("data-theme",t);}catch(e){}
+    var s=document.createElement("script");s.src="https://plus-status.beloplan.be/status.js";s.defer=true;document.head.appendChild(s);
+    })();
+  name: Beloplan Plus status
+  introTitle: "Beloplan Plus status"
+  introMessage: "Live availability of Beloplan Plus, with planned maintenance and past incidents. Maintenance is announced here at least 7 days ahead. For notices by email, write to status@beloplan.be."
+  navbar:
+    - title: Status
+      href: /
+    - title: Beloplan Plus
+      href: https://plus.beloplan.be/
+
+# Plain text, no emoji: the Beloplan UI never uses emoji.
+i18n:
+  liveStatus: "Live status"
